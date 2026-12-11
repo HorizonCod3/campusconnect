@@ -212,3 +212,10 @@ alisivujen headerit
   }
 }
 
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #171b24;
+    color: #f5f5f5;
+  }
+}
