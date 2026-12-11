@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9a3412">
+  <meta name="description" content="TaukoTuutori auttaa rytmittämään opiskelua ja pitämään pieniä liiketaukoja.">
+  <title>Opiskeluajastin – TaukoTuutori</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site">
+    <header class="site-header">
+      <a class="campus-back" href="../index.html">← Takaisin CampusConnectiin</a>
+      <a class="logo" href="index.html" aria-label="TaukoTuutori – etusivu">⏱ TaukoTuutori</a>
+      <nav class="nav" aria-label="Päävalikko"><a href="index.html">Etusivu</a><a href="ajastin.html" aria-current="page">Ajastin</a><a href="liiketauot.html">Liiketauot</a><a href="edistyminen.html">Edistyminen</a></nav>
+    </header>
+    <main id="main"><span class="eyebrow">Opiskelu</span><h1>Opiskeluajastin</h1><p>Valitse opiskelujakson pituus ja käynnistä ajastin. Ajastin toimii, kun sivu on avoinna.</p><section class="card" aria-labelledby="timer-heading"><h2 id="timer-heading">Valitse oma rytmisi</h2><label class="field" for="minutes">Opiskelujakson pituus (1–180 minuuttia)</label><input id="minutes" type="number" min="1" max="180" value="25" inputmode="numeric"><div id="clock" class="clock" role="timer" aria-label="Jäljellä oleva aika">25:00</div><p id="timer-status" class="status" role="status" aria-live="polite">Valmis aloittamaan.</p><button class="button" id="start" type="button">Käynnistä ajastin</button><button class="button secondary" id="pause" type="button" disabled>Keskeytä</button><button class="button secondary" id="reset" type="button">Nollaa</button></section><p>Voit pitää tauon myös ennen ajastimen loppumista.</p><a class="button" href="liiketauot.html">Siirry liiketaukoihin</a></main>
+    <footer><p>TaukoTuutori – liike tekee tauon. Opiskeluprojektin ensimmäinen versio.</p></footer>
+  </div>
+</body>
+</html>
